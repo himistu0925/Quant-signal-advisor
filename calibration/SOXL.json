@@ -1,36 +1,36 @@
 {
   "ticker": "SOXL",
   "weights": {
-    "BollingerBands": 2.34636743213125,
+    "BollingerBands": 1.8965942444329804,
     "Fibonacci": 0.0,
-    "Ichimoku": 2.2066141593787476,
-    "MACD": 0.7498388623974389,
-    "MA": 0.6776430630621543,
-    "RSI": 1.0195364830304094,
+    "Ichimoku": 1.392639724468566,
+    "MACD": 0.0,
+    "MA": 1.5804399931878441,
+    "RSI": 2.1303260379106086,
     "SupportResistance": 0.0
   },
   "buy_threshold": 2.0,
   "sell_threshold": -2.0,
   "train_metrics": {
-    "cumulative_return": 0.02141407400812234,
-    "cagr": 0.005906968463530449,
-    "max_drawdown": -0.7442216850495351,
-    "sharpe_ratio": 0.4105635825735631,
-    "win_rate": 0.4444444444444444,
-    "avg_win_loss_ratio": 1.6460984420390001,
-    "total_trades": 9,
-    "benchmark_return": 0.493515999287105,
-    "excess_return": -0.47210192527898265
+    "cumulative_return": 1.619023700075454,
+    "cagr": 0.30766158912264663,
+    "max_drawdown": -0.635916630344282,
+    "sharpe_ratio": 0.7298041666415515,
+    "win_rate": 0.75,
+    "avg_win_loss_ratio": 12.666103447119653,
+    "total_trades": 4,
+    "benchmark_return": 0.49638192253150537,
+    "excess_return": 1.1226417775439486
   },
   "test_metrics": {
-    "cumulative_return": 1.3357277278690884,
-    "cagr": 1.337085281633152,
-    "max_drawdown": -0.3326073946991803,
-    "sharpe_ratio": 1.4774189958961501,
-    "win_rate": 0.75,
-    "avg_win_loss_ratio": 2.042950055187397,
-    "total_trades": 4,
-    "benchmark_return": 0.1110659975642978,
-    "excess_return": 1.2246617303047906
+    "cumulative_return": -0.6016392923329685,
+    "cagr": -0.6018903434339867,
+    "max_drawdown": -0.812016811605188,
+    "sharpe_ratio": -0.31839395109037444,
+    "win_rate": 0.0,
+    "avg_win_loss_ratio": 0.0,
+    "total_trades": 1,
+    "benchmark_return": 0.08683435364549386,
+    "excess_return": -0.6884736459784624
   }
 }
