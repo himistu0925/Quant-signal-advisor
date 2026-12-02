@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-01T03:45:33.501595",
+  "generated_at": "2026-12-02T11:43:49.491017",
   "tickers": [
     {
       "ticker": "TQQQ",
       "calibration": {
         "status": "calibrated",
         "weights": {
-          "BollingerBands": 0.06344535857190345,
+          "BollingerBands": 0.6045411022802901,
           "Fibonacci": 0.0,
-          "Ichimoku": 0.04716775853438155,
+          "Ichimoku": 0.022262541661975985,
           "MACD": 0.0,
           "MA": 0.0,
-          "RSI": 6.8893868828937155,
+          "RSI": 6.3731963560577345,
           "SupportResistance": 0.0
         },
         "buy_threshold": 2.0,
         "sell_threshold": -2.0,
         "test_metrics": {
-          "cumulative_return": 0.4350180815677862,
-          "cagr": 0.43537312285856533,
-          "max_drawdown": -0.022949978543943872,
-          "sharpe_ratio": 2.3468491515983154,
+          "cumulative_return": 0.5106500963424982,
+          "cagr": 0.5110770085171801,
+          "max_drawdown": -0.31833220219940905,
+          "sharpe_ratio": 1.3188681562491715,
           "win_rate": 1.0,
           "avg_win_loss_ratio": null,
-          "total_trades": 1,
-          "benchmark_return": 0.1110659975642978,
-          "excess_return": 0.3239520840034884
+          "total_trades": 2,
+          "benchmark_return": 0.08683435364549386,
+          "excess_return": 0.4238157426970044
         }
       }
     },
@@ -34,26 +34,26 @@
       "calibration": {
         "status": "calibrated",
         "weights": {
-          "BollingerBands": 2.34636743213125,
+          "BollingerBands": 1.8965942444329804,
           "Fibonacci": 0.0,
-          "Ichimoku": 2.2066141593787476,
-          "MACD": 0.7498388623974389,
-          "MA": 0.6776430630621543,
-          "RSI": 1.0195364830304094,
+          "Ichimoku": 1.392639724468566,
+          "MACD": 0.0,
+          "MA": 1.5804399931878441,
+          "RSI": 2.1303260379106086,
           "SupportResistance": 0.0
         },
         "buy_threshold": 2.0,
         "sell_threshold": -2.0,
         "test_metrics": {
-          "cumulative_return": 1.3357277278690884,
-          "cagr": 1.337085281633152,
-          "max_drawdown": -0.3326073946991803,
-          "sharpe_ratio": 1.4774189958961501,
-          "win_rate": 0.75,
-          "avg_win_loss_ratio": 2.042950055187397,
-          "total_trades": 4,
-          "benchmark_return": 0.1110659975642978,
-          "excess_return": 1.2246617303047906
+          "cumulative_return": -0.6016392923329685,
+          "cagr": -0.6018903434339867,
+          "max_drawdown": -0.812016811605188,
+          "sharpe_ratio": -0.31839395109037444,
+          "win_rate": 0.0,
+          "avg_win_loss_ratio": 0.0,
+          "total_trades": 1,
+          "benchmark_return": 0.08683435364549386,
+          "excess_return": -0.6884736459784624
         }
       }
     },
@@ -62,26 +62,26 @@
       "calibration": {
         "status": "calibrated",
         "weights": {
-          "BollingerBands": 0.9878305197907407,
-          "Fibonacci": 0.24918280810783344,
-          "Ichimoku": 0.5196024572123878,
+          "BollingerBands": 1.1219643279295906,
+          "Fibonacci": 0.0,
+          "Ichimoku": 0.4819971564208786,
           "MACD": 0.0,
           "MA": 0.0,
-          "RSI": 5.243384214889037,
+          "RSI": 5.396038515649531,
           "SupportResistance": 0.0
         },
         "buy_threshold": 2.0,
         "sell_threshold": -2.0,
         "test_metrics": {
-          "cumulative_return": 0.292728147096577,
-          "cagr": 0.2929555055759159,
+          "cumulative_return": 0.5677088138068431,
+          "cagr": 0.5681916728859051,
           "max_drawdown": -0.11171907546102844,
-          "sharpe_ratio": 1.7049835570545815,
+          "sharpe_ratio": 2.1879872147943193,
           "win_rate": 1.0,
           "avg_win_loss_ratio": null,
-          "total_trades": 1,
-          "benchmark_return": 0.1110659975642978,
-          "excess_return": 0.18166214953227922
+          "total_trades": 2,
+          "benchmark_return": 0.08683435364549386,
+          "excess_return": 0.48087446016134927
         }
       }
     },
@@ -90,26 +90,26 @@
       "calibration": {
         "status": "calibrated",
         "weights": {
-          "BollingerBands": 1.508662247035269,
+          "BollingerBands": 1.665884334610785,
           "Fibonacci": 0.0,
-          "Ichimoku": 1.704199420281705,
-          "MACD": 1.0090911875799624,
+          "Ichimoku": 1.68452470055059,
+          "MACD": 0.7117272266191673,
           "MA": 0.0,
-          "RSI": 2.7780471451030637,
+          "RSI": 2.937863738219458,
           "SupportResistance": 0.0
         },
         "buy_threshold": 2.0,
         "sell_threshold": -2.0,
         "test_metrics": {
-          "cumulative_return": 0.31417041766238074,
-          "cagr": 0.3144163576073622,
-          "max_drawdown": -0.11239461634540282,
-          "sharpe_ratio": 1.7467020773979132,
+          "cumulative_return": 0.3214906703658209,
+          "cagr": 0.32174300901743536,
+          "max_drawdown": -0.11239477165146972,
+          "sharpe_ratio": 1.704424621109574,
           "win_rate": 1.0,
           "avg_win_loss_ratio": null,
-          "total_trades": 2,
-          "benchmark_return": 0.1110659975642978,
-          "excess_return": 0.20310442009808294
+          "total_trades": 3,
+          "benchmark_return": 0.08683435364549386,
+          "excess_return": 0.23465631672032705
         }
       }
     },
@@ -118,12 +118,12 @@
       "calibration": {
         "status": "calibrated",
         "weights": {
-          "BollingerBands": 2.1694354519760477,
+          "BollingerBands": 2.081324175122343,
           "Fibonacci": 0.0,
-          "Ichimoku": 0.2718648056537906,
-          "MACD": 2.0147991635416047,
-          "MA": 0.19525762052269696,
-          "RSI": 2.3486429583058603,
+          "Ichimoku": 0.2706380031298047,
+          "MACD": 1.3112797175542776,
+          "MA": 0.7150750290231596,
+          "RSI": 2.621683075170415,
           "SupportResistance": 0.0
         },
         "buy_threshold": 5.0,
@@ -136,8 +136,8 @@
           "win_rate": 0.0,
           "avg_win_loss_ratio": 0.0,
           "total_trades": 0,
-          "benchmark_return": 0.1110659975642978,
-          "excess_return": -0.1110659975642978
+          "benchmark_return": 0.08683435364549386,
+          "excess_return": -0.08683435364549386
         }
       }
     }
@@ -192,70 +192,130 @@
     }
   ],
   "last_check": {
-    "timestamp": "2026-11-30T22:45:33.180353-05:00",
+    "timestamp": "2026-12-02T06:43:49.100940-05:00",
     "market_open": false,
     "tickers": {}
   },
   "universe_candidates": [
     {
-      "ticker": "AFYA",
-      "name": "Afya Limited - Class A Common Shares",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 11.880000114440918,
-      "stop_price": 10.618794348823391,
-      "target_price": 14.402411645675972,
-      "position_pct": 0.09419557409511274,
-      "as_of": "2026-11-28T04:53:05.071259+00:00"
-    },
-    {
-      "ticker": "ALVO",
-      "name": "Alvotech - Ordinary Shares",
-      "exchange": "NASDAQ",
-      "score": -3.0,
+      "ticker": "VNLA",
+      "name": "Janus Henderson Short Duration Income ETF",
+      "exchange": "NYSE Arca",
+      "score": -5.0,
       "direction": "SELL",
-      "price": 3.690000057220459,
+      "price": 48.529998779296875,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-11-28T04:53:05.071259+00:00"
+      "as_of": "2026-12-01T12:05:23.799505+00:00"
     },
     {
-      "ticker": "QFIN",
-      "name": "Qfin Holdings, Inc.  - American Depositary Shares",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 4.815000057220459,
-      "stop_price": 4.0929475746366775,
-      "target_price": 6.259105022388022,
-      "position_pct": 0.06668490412207348,
-      "as_of": "2026-11-28T04:53:05.071259+00:00"
-    },
-    {
-      "ticker": "TSLS",
-      "name": "Direxion Daily TSLA Bear 1X ETF",
-      "exchange": "NASDAQ",
-      "score": -3.0,
+      "ticker": "JSI",
+      "name": "Janus Henderson Securitized Income ETF",
+      "exchange": "NYSE Arca",
+      "score": -4.5,
       "direction": "SELL",
-      "price": 48.68000030517578,
+      "price": 49.779998779296875,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-11-28T04:53:05.071259+00:00"
+      "as_of": "2026-12-01T12:05:23.799505+00:00"
     },
     {
-      "ticker": "ITUB",
-      "name": "Itau Unibanco Banco Holding SA American Depositary Shares (Each repstg 500 Preferred shares)",
-      "exchange": "NYSE",
+      "ticker": "PULS",
+      "name": "PGIM Ultra Short Bond ETF",
+      "exchange": "NYSE Arca",
+      "score": -4.0,
+      "direction": "SELL",
+      "price": 49.439998626708984,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-01T12:05:23.799505+00:00"
+    },
+    {
+      "ticker": "AAXJ",
+      "name": "iShares MSCI All Country Asia ex Japan ETF",
+      "exchange": "NASDAQ",
       "score": 3.0,
       "direction": "BUY",
-      "price": 7.659999847412109,
-      "stop_price": 6.980380850412189,
-      "target_price": 9.01923784141195,
-      "position_pct": 0.11271020794336335,
-      "as_of": "2026-11-28T04:53:05.071259+00:00"
+      "price": 103.20999908447266,
+      "stop_price": 96.6620081683402,
+      "target_price": 116.30598091673758,
+      "position_pct": 0.15762086479104812,
+      "as_of": "2026-12-01T12:05:23.799505+00:00"
+    },
+    {
+      "ticker": "ARQQ",
+      "name": "Arqit Quantum Inc. - Ordinary Shares",
+      "exchange": "NASDAQ",
+      "score": 3.0,
+      "direction": "BUY",
+      "price": 16.34000015258789,
+      "stop_price": 12.113346231610294,
+      "target_price": 24.793307994543085,
+      "position_pct": 0.03865942293380046,
+      "as_of": "2026-12-01T12:05:23.799505+00:00"
+    },
+    {
+      "ticker": "ATEX",
+      "name": "Anterix Inc. - Common Stock",
+      "exchange": "NASDAQ",
+      "score": 3.0,
+      "direction": "BUY",
+      "price": 95.9800033569336,
+      "stop_price": 81.37253815427854,
+      "target_price": 125.19493376224369,
+      "position_pct": 0.06570613177944679,
+      "as_of": "2026-12-01T12:05:23.799505+00:00"
+    },
+    {
+      "ticker": "BELFA",
+      "name": "Bel Fuse Inc. - Class A Common Stock",
+      "exchange": "NASDAQ",
+      "score": 3.0,
+      "direction": "BUY",
+      "price": 176.77000427246094,
+      "stop_price": 152.2725538779721,
+      "target_price": 225.76490506143864,
+      "position_pct": 0.0721585313679127,
+      "as_of": "2026-12-01T12:05:23.799505+00:00"
+    },
+    {
+      "ticker": "BLMN",
+      "name": "Bloomin' Brands, Inc. - Common Stock",
+      "exchange": "NASDAQ",
+      "score": 3.0,
+      "direction": "BUY",
+      "price": 11.670000076293945,
+      "stop_price": 10.310719961774373,
+      "target_price": 14.38856030533309,
+      "position_pct": 0.08585426912111213,
+      "as_of": "2026-12-01T12:05:23.799505+00:00"
+    },
+    {
+      "ticker": "CRVS",
+      "name": "Corvus Pharmaceuticals, Inc. - Common Stock",
+      "exchange": "NASDAQ",
+      "score": 3.0,
+      "direction": "BUY",
+      "price": 11.84000015258789,
+      "stop_price": 10.481749608348117,
+      "target_price": 14.556501241067437,
+      "position_pct": 0.08717095828012245,
+      "as_of": "2026-12-01T12:05:23.799505+00:00"
+    },
+    {
+      "ticker": "CSTL",
+      "name": "Castle Biosciences, Inc. - Common stock",
+      "exchange": "NASDAQ",
+      "score": 3.0,
+      "direction": "BUY",
+      "price": 34.83000183105469,
+      "stop_price": 31.35779326807133,
+      "target_price": 41.7744189570214,
+      "position_pct": 0.10031079988216025,
+      "as_of": "2026-12-01T12:05:23.799505+00:00"
     }
   ]
 }
