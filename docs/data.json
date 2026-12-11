@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:01:59.850358",
+  "generated_at": "2026-12-11T06:31:18.752229",
   "tickers": [
     {
       "ticker": "TQQQ",
@@ -192,130 +192,130 @@
     }
   ],
   "last_check": {
-    "timestamp": "2026-12-09T23:01:59.562512-05:00",
+    "timestamp": "2026-12-11T01:31:18.380813-05:00",
     "market_open": false,
     "tickers": {}
   },
   "universe_candidates": [
     {
-      "ticker": "MANU",
-      "name": "Manchester United Ltd. Class A Ordinary Shares",
+      "ticker": "OCUL",
+      "name": "Ocular Therapeutix, Inc. - Common Stock",
+      "exchange": "NASDAQ",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 5.440000057220459,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-10T11:26:22.988633+00:00"
+    },
+    {
+      "ticker": "KFY",
+      "name": "Korn Ferry Common Stock",
+      "exchange": "NYSE",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 69.69999694824219,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-10T11:26:22.988633+00:00"
+    },
+    {
+      "ticker": "VAC",
+      "name": "Marriott Vacations Worldwide Corporation Common Stock",
       "exchange": "NYSE",
       "score": 4.5,
       "direction": "BUY",
-      "price": 24.260000228881836,
-      "stop_price": 22.198429893580204,
-      "target_price": 28.383140899485095,
-      "position_pct": 0.11767728616124241,
-      "as_of": "2026-12-09T07:53:18.990138+00:00"
+      "price": 120.66000366210938,
+      "stop_price": 111.2102132021713,
+      "target_price": 139.55958458198552,
+      "position_pct": 0.127685374796025,
+      "as_of": "2026-12-10T11:26:22.988633+00:00"
     },
     {
-      "ticker": "WLY",
-      "name": "John Wiley & Sons, Inc. Common Stock",
-      "exchange": "NYSE",
-      "score": 4.5,
-      "direction": "BUY",
-      "price": 53.31999969482422,
-      "stop_price": 49.59309602687167,
-      "target_price": 60.773807030729316,
-      "position_pct": 0.143067823709317,
-      "as_of": "2026-12-09T07:53:18.990138+00:00"
-    },
-    {
-      "ticker": "AGNC",
-      "name": "AGNC Investment Corp. - Common Stock",
+      "ticker": "ADBE",
+      "name": "Adobe Inc. - Common Stock",
       "exchange": "NASDAQ",
       "score": -3.0,
       "direction": "SELL",
-      "price": 7.630000114440918,
+      "price": 208.10000610351562,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-09T07:53:18.990138+00:00"
+      "as_of": "2026-12-10T11:26:22.988633+00:00"
     },
     {
-      "ticker": "AMAL",
-      "name": "Amalgamated Financial Corp. - Common Stock",
+      "ticker": "BSCU",
+      "name": "Invesco BulletShares 2030 Corporate Bond ETF",
       "exchange": "NASDAQ",
       "score": 3.0,
       "direction": "BUY",
-      "price": 44.9900016784668,
-      "stop_price": 42.600655006991204,
-      "target_price": 49.768695021417976,
-      "position_pct": 0.1882941567900748,
-      "as_of": "2026-12-09T07:53:18.990138+00:00"
+      "price": 16.274999618530273,
+      "stop_price": 16.181639206135248,
+      "target_price": 16.461720443320324,
+      "position_pct": 0.25,
+      "as_of": "2026-12-10T11:26:22.988633+00:00"
     },
     {
-      "ticker": "CMCSA",
-      "name": "Comcast Corporation - Class A Common Stock",
+      "ticker": "BYND",
+      "name": "Beyond Meat, Inc. - Common stock",
       "exchange": "NASDAQ",
       "score": 3.0,
       "direction": "BUY",
-      "price": 27.309999465942383,
-      "stop_price": 25.62345830237459,
-      "target_price": 30.683081793077967,
-      "position_pct": 0.16192904185136794,
-      "as_of": "2026-12-09T07:53:18.990138+00:00"
+      "price": 8.760000228881836,
+      "stop_price": 7.013688201508862,
+      "target_price": 12.252624283627783,
+      "position_pct": 0.05016285802062391,
+      "as_of": "2026-12-10T11:26:22.988633+00:00"
     },
     {
-      "ticker": "COGT",
-      "name": "Cogent Biosciences, Inc. - Common Stock",
+      "ticker": "CAMT",
+      "name": "Camtek Ltd. - Ordinary Shares",
       "exchange": "NASDAQ",
       "score": -3.0,
       "direction": "SELL",
-      "price": 26.200000762939453,
+      "price": 87.5,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-09T07:53:18.990138+00:00"
+      "as_of": "2026-12-10T11:26:22.988633+00:00"
     },
     {
-      "ticker": "CRDO",
-      "name": "Credo Technology Group Holding Ltd - Ordinary Shares",
-      "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 90.8499984741211,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-09T07:53:18.990138+00:00"
-    },
-    {
-      "ticker": "FRME",
-      "name": "First Merchants Corporation - Common Stock",
+      "ticker": "FFIN",
+      "name": "First Financial Bankshares, Inc. - Common Stock",
       "exchange": "NASDAQ",
       "score": 3.0,
       "direction": "BUY",
-      "price": 36.040000915527344,
-      "stop_price": 34.50957873649713,
-      "target_price": 39.10084527358777,
-      "position_pct": 0.23549058167965708,
-      "as_of": "2026-12-09T07:53:18.990138+00:00"
+      "price": 27.200000762939453,
+      "stop_price": 25.88457142382233,
+      "target_price": 29.830859441173697,
+      "position_pct": 0.20677660102362697,
+      "as_of": "2026-12-10T11:26:22.988633+00:00"
     },
     {
-      "ticker": "KBWD",
-      "name": "Invesco KBW High Dividend Yield Financial ETF",
+      "ticker": "GIII",
+      "name": "G-III Apparel Group, LTD. - Common Stock",
       "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 9.6899995803833,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-09T07:53:18.990138+00:00"
+      "score": 3.0,
+      "direction": "BUY",
+      "price": 29.450000762939453,
+      "stop_price": 27.29245002982256,
+      "target_price": 33.76510222917324,
+      "position_pct": 0.1364973732061202,
+      "as_of": "2026-12-10T11:26:22.988633+00:00"
     },
     {
-      "ticker": "LGND",
-      "name": "Ligand Pharmaceuticals Incorporated - Common Stock",
+      "ticker": "HUBG",
+      "name": "Hub Group, Inc. - Class A Common Stock",
       "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 297.4700012207031,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-09T07:53:18.990138+00:00"
+      "score": 3.0,
+      "direction": "BUY",
+      "price": 22.270000457763672,
+      "stop_price": 19.570261550260117,
+      "target_price": 27.66947827277078,
+      "position_pct": 0.08248945998395343,
+      "as_of": "2026-12-10T11:26:22.988633+00:00"
     }
   ]
 }
