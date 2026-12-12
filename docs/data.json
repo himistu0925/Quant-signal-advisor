@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:31:18.752229",
+  "generated_at": "2026-12-12T06:28:45.136234",
   "tickers": [
     {
       "ticker": "TQQQ",
@@ -192,130 +192,130 @@
     }
   ],
   "last_check": {
-    "timestamp": "2026-12-11T01:31:18.380813-05:00",
+    "timestamp": "2026-12-12T01:28:44.738448-05:00",
     "market_open": false,
     "tickers": {}
   },
   "universe_candidates": [
     {
-      "ticker": "OCUL",
-      "name": "Ocular Therapeutix, Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -4.5,
-      "direction": "SELL",
-      "price": 5.440000057220459,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-10T11:26:22.988633+00:00"
-    },
-    {
-      "ticker": "KFY",
-      "name": "Korn Ferry Common Stock",
-      "exchange": "NYSE",
-      "score": -4.5,
-      "direction": "SELL",
-      "price": 69.69999694824219,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-10T11:26:22.988633+00:00"
-    },
-    {
-      "ticker": "VAC",
-      "name": "Marriott Vacations Worldwide Corporation Common Stock",
-      "exchange": "NYSE",
-      "score": 4.5,
-      "direction": "BUY",
-      "price": 120.66000366210938,
-      "stop_price": 111.2102132021713,
-      "target_price": 139.55958458198552,
-      "position_pct": 0.127685374796025,
-      "as_of": "2026-12-10T11:26:22.988633+00:00"
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 208.10000610351562,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-10T11:26:22.988633+00:00"
-    },
-    {
-      "ticker": "BSCU",
-      "name": "Invesco BulletShares 2030 Corporate Bond ETF",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 16.274999618530273,
-      "stop_price": 16.181639206135248,
-      "target_price": 16.461720443320324,
-      "position_pct": 0.25,
-      "as_of": "2026-12-10T11:26:22.988633+00:00"
-    },
-    {
-      "ticker": "BYND",
-      "name": "Beyond Meat, Inc. - Common stock",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 8.760000228881836,
-      "stop_price": 7.013688201508862,
-      "target_price": 12.252624283627783,
-      "position_pct": 0.05016285802062391,
-      "as_of": "2026-12-10T11:26:22.988633+00:00"
-    },
-    {
       "ticker": "CAMT",
       "name": "Camtek Ltd. - Ordinary Shares",
       "exchange": "NASDAQ",
-      "score": -3.0,
+      "score": -4.5,
       "direction": "SELL",
-      "price": 87.5,
+      "price": 83.30000305175781,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-10T11:26:22.988633+00:00"
+      "as_of": "2026-12-11T12:16:13.935905+00:00"
     },
     {
-      "ticker": "FFIN",
-      "name": "First Financial Bankshares, Inc. - Common Stock",
+      "ticker": "NTRS",
+      "name": "Northern Trust Corporation - Common Stock",
       "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 27.200000762939453,
-      "stop_price": 25.88457142382233,
-      "target_price": 29.830859441173697,
-      "position_pct": 0.20677660102362697,
-      "as_of": "2026-12-10T11:26:22.988633+00:00"
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 155.89999389648438,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-11T12:16:13.935905+00:00"
     },
     {
-      "ticker": "GIII",
-      "name": "G-III Apparel Group, LTD. - Common Stock",
+      "ticker": "TSMX",
+      "name": "Direxion Daily TSM Bull 2X ETF",
       "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 29.450000762939453,
-      "stop_price": 27.29245002982256,
-      "target_price": 33.76510222917324,
-      "position_pct": 0.1364973732061202,
-      "as_of": "2026-12-10T11:26:22.988633+00:00"
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 33.65999984741211,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-11T12:16:13.935905+00:00"
     },
     {
-      "ticker": "HUBG",
-      "name": "Hub Group, Inc. - Class A Common Stock",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 22.270000457763672,
-      "stop_price": 19.570261550260117,
-      "target_price": 27.66947827277078,
-      "position_pct": 0.08248945998395343,
-      "as_of": "2026-12-10T11:26:22.988633+00:00"
+      "ticker": "CRBG",
+      "name": "Corebridge Financial Inc. Common Stock",
+      "exchange": "NYSE",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 31.040000915527344,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-11T12:16:13.935905+00:00"
+    },
+    {
+      "ticker": "HELO",
+      "name": "JPMorgan Hedged Equity Laddered Overlay ETF",
+      "exchange": "NYSE Arca",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 65.58000183105469,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-11T12:16:13.935905+00:00"
+    },
+    {
+      "ticker": "HYG",
+      "name": "iShares iBoxx $ High Yield Corporate Bond ETF",
+      "exchange": "NYSE Arca",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 75.94999694824219,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-11T12:16:13.935905+00:00"
+    },
+    {
+      "ticker": "HYS",
+      "name": "PIMCO 0-5 Year High Yield Corporate Bond Exchange-Traded Fund",
+      "exchange": "NYSE Arca",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 88.2699966430664,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-11T12:16:13.935905+00:00"
+    },
+    {
+      "ticker": "LYG",
+      "name": "Lloyds Banking Group Plc American Depositary Shares",
+      "exchange": "NYSE",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 4.71999979019165,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-11T12:16:13.935905+00:00"
+    },
+    {
+      "ticker": "PHYL",
+      "name": "PGIM Active High Yield Bond ETF",
+      "exchange": "Cboe BZX",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 33.029998779296875,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-11T12:16:13.935905+00:00"
+    },
+    {
+      "ticker": "XLB",
+      "name": "State Street Materials Select Sector SPDR ETF",
+      "exchange": "NYSE Arca",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 49.75,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-11T12:16:13.935905+00:00"
     }
   ]
 }
