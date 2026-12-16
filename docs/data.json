@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:27:17.774202",
+  "generated_at": "2026-12-16T21:38:58.089912",
   "tickers": [
     {
       "ticker": "TQQQ",
@@ -192,130 +192,22 @@
     }
   ],
   "last_check": {
-    "timestamp": "2026-12-16T01:27:17.387202-05:00",
+    "timestamp": "2026-12-16T16:38:57.737299-05:00",
     "market_open": false,
     "tickers": {}
   },
   "universe_candidates": [
     {
-      "ticker": "ABSI",
-      "name": "Absci Corporation - Common Stock",
+      "ticker": "SLTE",
+      "name": "Slate Medicines, Inc. - Common Stock",
       "exchange": "NASDAQ",
       "score": -4.5,
       "direction": "SELL",
-      "price": 6.857999801635742,
+      "price": 10.399999618530273,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-15T17:03:43.564192+00:00"
-    },
-    {
-      "ticker": "KMTS",
-      "name": "Kestra Medical Technologies, Ltd. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -4.5,
-      "direction": "SELL",
-      "price": 23.520000457763672,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-15T17:03:43.564192+00:00"
-    },
-    {
-      "ticker": "BKR",
-      "name": "Baker Hughes Company - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 44.25600051879883,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-15T17:03:43.564192+00:00"
-    },
-    {
-      "ticker": "EDRY",
-      "name": "EuroDry Ltd. - Common Shares",
-      "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 30.8257999420166,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-15T17:03:43.564192+00:00"
-    },
-    {
-      "ticker": "EXPE",
-      "name": "Expedia Group, Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 230.92999267578125,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-15T17:03:43.564192+00:00"
-    },
-    {
-      "ticker": "PAA",
-      "name": "Plains All American Pipeline, L.P. - Common Units representing Limited Partner Interests",
-      "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 23.04640007019043,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-15T17:03:43.564192+00:00"
-    },
-    {
-      "ticker": "TUR",
-      "name": "iShares MSCI Turkey ETF",
-      "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 27.530000686645508,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-15T17:03:43.564192+00:00"
-    },
-    {
-      "ticker": "USAR",
-      "name": "USA Rare Earth, Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 5.045000076293945,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-15T17:03:43.564192+00:00"
-    },
-    {
-      "ticker": "XPEL",
-      "name": "XPEL, Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 35.79999923706055,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-15T17:03:43.564192+00:00"
-    },
-    {
-      "ticker": "APTV",
-      "name": "Aptiv PLC Ordinary Shares",
-      "exchange": "NYSE",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 34.4900016784668,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-15T17:03:43.564192+00:00"
+      "as_of": "2026-12-16T10:21:04.602966+00:00"
     }
   ]
 }
