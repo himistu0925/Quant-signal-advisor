@@ -45,5 +45,20 @@
     "stop_price": 18.371557207786207,
     "target_price": 99.80758291108774,
     "position_pct": 0.01676784889087781
+  },
+  {
+    "ticker": "AAPL",
+    "direction": "BUY",
+    "price": 329.7950134277344,
+    "timestamp": "2026-12-17T13:19:18.499094-05:00",
+    "score": 2.165884334610785,
+    "threshold": 2.0,
+    "reasons": [
+      "BB(mid=345.52, upper=365.00, lower=326.05)",
+      "News: 42 positive / 12 negative keyword hits across 249 headlines"
+    ],
+    "stop_price": 315.70670247340047,
+    "target_price": 357.9716353364022,
+    "position_pct": 0.23409123669738527
   }
 ]

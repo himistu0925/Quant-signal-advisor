@@ -40,10 +40,10 @@
 </head>
 <body>
 <h1>퀀트 신호 어드바이저 대시보드</h1>
-<p class="meta">생성 시각: 2026-12-17T02:14:14.579859</p>
+<p class="meta">생성 시각: 2026-12-17T18:19:22.029266</p>
 
 <h2>마지막 체크</h2>
-<p>마지막 워크플로 실행: 2026-12-16T21:14:14.323124-05:00 (장 마감 시간이라 스킵됨)</p>
+<p>마지막 체크: 2026-12-17T13:19:18.499094-05:00</p><table><tr><th>종목</th><th>현재 스코어</th><th>방향</th></tr><tr><td>TQQQ</td><td>-0.50</td><td><span class="badge badge-neutral">중립</span></td></tr><tr><td>SOXL</td><td>0.00</td><td><span class="badge badge-neutral">중립</span></td></tr><tr><td>UPRO</td><td>0.50</td><td><span class="badge badge-neutral">중립</span></td></tr><tr><td>AAPL</td><td>2.17</td><td><span class="badge badge-buy">BUY</span></td></tr><tr><td>GOOGL</td><td>0.50</td><td><span class="badge badge-neutral">중립</span></td></tr></table>
 
 <h2>워치리스트 현황</h2>
 <table>
@@ -218,16 +218,26 @@ searchInput.addEventListener("input", async () => {
 <h2>최근 신호 히스토리</h2>
 <table>
 <tr><th>시각</th><th>종목</th><th>방향</th><th>가격</th><th>근거</th><th>리스크 (ATR 기준)</th></tr>
+<tr><td>2026-12-17T13:19:18.499094-05:00</td><td>AAPL</td><td>BUY</td><td>$329.80</td><td>BB(mid=345.52, upper=365.00, lower=326.05) · News: 42 positive / 12 negative keyword hits across 249 headlines</td><td>손절 $315.71 / 익절 $357.97 (23.4%)</td></tr>
 <tr><td>2026-11-06T14:55:23.331155-05:00</td><td>SOXL</td><td>BUY</td><td>$45.52</td><td>BB(mid=90.27, upper=137.23, lower=43.31) · RSI(14)=28.9</td><td>손절 $18.37 / 익절 $99.81 (1.7%)</td></tr>
 <tr><td>2026-11-05T15:36:12.457692-05:00</td><td>TQQQ</td><td>BUY</td><td>$51.17</td><td>Fib(38.2%=69.19, 61.8%=75.35, close=51.17) · RSI(14)=27.2 · S/R(resistance=83.40, support=59.22, close=51.17)</td><td>손절 $42.38 / 익절 $68.73 (5.8%)</td></tr>
 <tr><td>2026-11-04T15:23:20.852014-05:00</td><td>AAPL</td><td>BUY</td><td>$352.59</td><td>BB(mid=343.06, upper=352.37, lower=333.76) · S/R(resistance=351.73, support=325.33, close=352.59) · News: 59 positive / 13 negative keyword hits across 246 headlines</td><td>손절 $335.54 / 익절 $386.69 (20.7%)</td></tr>
 </table>
 
 <h2>자동 발굴 후보 (전체 미국 상장 종목/ETF 스캔)</h2>
-<p class="meta">기준 시각: 2026-12-16T10:21:04.602966+00:00 · 워치리스트 미포함 종목 중 유동성 필터 통과 + 현재 매수/매도 신호가 있는 상위 종목 (참고용, 알림 발송 대상 아님)</p>
+<p class="meta">기준 시각: 2026-12-17T03:27:27.586940+00:00 · 워치리스트 미포함 종목 중 유동성 필터 통과 + 현재 매수/매도 신호가 있는 상위 종목 (참고용, 알림 발송 대상 아님)</p>
 <table>
 <tr><th>종목</th><th>이름</th><th>거래소</th><th>방향</th><th>스코어</th><th>리스크 (ATR 기준)</th></tr>
-<tr><td>SLTE</td><td>Slate Medicines, Inc. - Common Stock</td><td>NASDAQ</td><td>SELL</td><td>-4.50</td><td>-</td></tr>
+<tr><td>FVRR</td><td>Fiverr International Ltd. Ordinary Shares, no par value</td><td>NYSE</td><td>SELL</td><td>-4.50</td><td>-</td></tr>
+<tr><td>LITZ</td><td>Tradr 2X Short LITE Daily ETF</td><td>Cboe BZX</td><td>SELL</td><td>-4.50</td><td>-</td></tr>
+<tr><td>LVS</td><td>Las Vegas Sands Corp. Common Stock</td><td>NYSE</td><td>SELL</td><td>-4.50</td><td>-</td></tr>
+<tr><td>MCS</td><td>Marcus Corporation (The) Common Stock</td><td>NYSE</td><td>SELL</td><td>-4.50</td><td>-</td></tr>
+<tr><td>NXP</td><td>Nuveen Select Tax Free Income Portfolio Common Stock</td><td>NYSE</td><td>SELL</td><td>-4.50</td><td>-</td></tr>
+<tr><td>WOR</td><td>Worthington Enterprises, Inc. Common Shares</td><td>NYSE</td><td>BUY</td><td>+4.50</td><td>손절 $59.79 / 익절 $75.27 (12.6%)</td></tr>
+<tr><td>YSS</td><td>York Space Systems Inc. Common Stock</td><td>NYSE</td><td>SELL</td><td>-4.50</td><td>-</td></tr>
+<tr><td>ACNB</td><td>ACNB Corporation - Common Stock</td><td>NASDAQ</td><td>BUY</td><td>+3.00</td><td>손절 $56.22 / 익절 $65.40 (19.4%)</td></tr>
+<tr><td>ALKT</td><td>Alkami Technology, Inc. - Common Stock</td><td>NASDAQ</td><td>SELL</td><td>-3.00</td><td>-</td></tr>
+<tr><td>APOG</td><td>Apogee Enterprises, Inc. - Common Stock</td><td>NASDAQ</td><td>BUY</td><td>+3.00</td><td>손절 $39.26 / 익절 $49.84 (12.1%)</td></tr>
 </table>
 </body>
 </html>
