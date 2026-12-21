@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:11:19.630454",
+  "generated_at": "2026-12-21T21:37:49.366679",
   "tickers": [
     {
       "ticker": "TQQQ",
@@ -207,130 +207,58 @@
     }
   ],
   "last_check": {
-    "timestamp": "2026-12-18T20:11:19.286467-05:00",
+    "timestamp": "2026-12-21T16:37:49.048388-05:00",
     "market_open": false,
     "tickers": {}
   },
   "universe_candidates": [
     {
-      "ticker": "VGSH",
-      "name": "Vanguard Short-Term Treasury ETF",
-      "exchange": "NASDAQ",
-      "score": -4.5,
-      "direction": "SELL",
-      "price": 57.470001220703125,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-18T02:29:32.185855+00:00"
-    },
-    {
-      "ticker": "KMX",
-      "name": "CarMax Inc",
-      "exchange": "NYSE",
-      "score": 4.5,
-      "direction": "BUY",
-      "price": 56.290000915527344,
-      "stop_price": 51.100863003498496,
-      "target_price": 66.66827673958504,
-      "position_pct": 0.10847659451301626,
-      "as_of": "2026-12-18T02:29:32.185855+00:00"
-    },
-    {
-      "ticker": "CASH",
-      "name": "Pathward Financial, Inc. - Common Stock",
+      "ticker": "SLTE",
+      "name": "Slate Medicines, Inc. - Common Stock",
       "exchange": "NASDAQ",
       "score": 3.0,
       "direction": "BUY",
-      "price": 64.47000122070312,
-      "stop_price": 60.69105115360488,
-      "target_price": 72.02790135489961,
-      "position_pct": 0.1706029454636535,
-      "as_of": "2026-12-18T02:29:32.185855+00:00"
+      "price": 10.039999961853027,
+      "stop_price": -5.751228996256533,
+      "target_price": 41.62245787807215,
+      "position_pct": 0.006357959844979008,
+      "as_of": "2026-12-19T02:26:44.057987+00:00"
     },
     {
-      "ticker": "DGCB",
-      "name": "Dimensional Global Credit ETF",
-      "exchange": "NASDAQ",
+      "ticker": "FLUD",
+      "name": "Franklin Ultra Short Bond ETF",
+      "exchange": "NYSE Arca",
       "score": -3.0,
       "direction": "SELL",
-      "price": 51.49470138549805,
+      "price": 24.829999923706055,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-18T02:29:32.185855+00:00"
+      "as_of": "2026-12-19T02:26:44.057987+00:00"
     },
     {
-      "ticker": "FISI",
-      "name": "Financial Institutions, Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 34.7400016784668,
-      "stop_price": 32.902546867009775,
-      "target_price": 38.41491130138085,
-      "position_pct": 0.18906588320895595,
-      "as_of": "2026-12-18T02:29:32.185855+00:00"
-    },
-    {
-      "ticker": "GABC",
-      "name": "German American Bancorp, Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 41.5099983215332,
-      "stop_price": 39.47183315545805,
-      "target_price": 45.58632865368351,
-      "position_pct": 0.20366356472212702,
-      "as_of": "2026-12-18T02:29:32.185855+00:00"
-    },
-    {
-      "ticker": "PEBO",
-      "name": "Peoples Bancorp Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 32.36000061035156,
-      "stop_price": 30.85142591477677,
-      "target_price": 35.37715000150115,
-      "position_pct": 0.21450711526101696,
-      "as_of": "2026-12-18T02:29:32.185855+00:00"
-    },
-    {
-      "ticker": "QQEW",
-      "name": "First Trust Nasdaq-100 Select Equal Weight ETF",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 150.13999938964844,
-      "stop_price": 142.31193147989947,
-      "target_price": 165.7961352091464,
-      "position_pct": 0.1917970067718318,
-      "as_of": "2026-12-18T02:29:32.185855+00:00"
-    },
-    {
-      "ticker": "VIAV",
-      "name": "Viavi Solutions Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 36.939998626708984,
-      "stop_price": 31.898489097150556,
-      "target_price": 47.02301768582584,
-      "position_pct": 0.073271702473494,
-      "as_of": "2026-12-18T02:29:32.185855+00:00"
-    },
-    {
-      "ticker": "AVA",
-      "name": "Avista Corporation Common Stock",
+      "ticker": "GAB",
+      "name": "Gabelli Equity Trust, Inc. (The) Common Stock",
       "exchange": "NYSE",
       "score": 3.0,
       "direction": "BUY",
-      "price": 35.970001220703125,
-      "stop_price": 34.4252293911699,
-      "target_price": 39.059544879769575,
-      "position_pct": 0.23284992989270106,
-      "as_of": "2026-12-18T02:29:32.185855+00:00"
+      "price": 5.190000057220459,
+      "stop_price": 4.98278136899752,
+      "target_price": 5.6044374336663365,
+      "position_pct": 0.25,
+      "as_of": "2026-12-19T02:26:44.057987+00:00"
+    },
+    {
+      "ticker": "TDTT",
+      "name": "Northern Trust iBoxx 3-Year Target Duration TIPS ETF",
+      "exchange": "NYSE Arca",
+      "score": -3.0,
+      "direction": "SELL",
+      "price": 23.079999923706055,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-19T02:26:44.057987+00:00"
     }
   ]
 }
