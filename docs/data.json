@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:37:49.366679",
+  "generated_at": "2026-12-22T03:14:50.692782",
   "tickers": [
     {
       "ticker": "TQQQ",
@@ -207,7 +207,7 @@
     }
   ],
   "last_check": {
-    "timestamp": "2026-12-21T16:37:49.048388-05:00",
+    "timestamp": "2026-12-21T22:14:50.337717-05:00",
     "market_open": false,
     "tickers": {}
   },
