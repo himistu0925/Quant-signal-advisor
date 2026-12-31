@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:16:57.288833",
+  "generated_at": "2026-12-31T20:29:19.238854",
   "tickers": [
     {
       "ticker": "TQQQ",
@@ -207,106 +207,156 @@
     }
   ],
   "last_check": {
-    "timestamp": "2026-12-30T20:16:56.896259-05:00",
-    "market_open": false,
-    "tickers": {}
+    "timestamp": "2026-12-31T15:29:15.148397-05:00",
+    "market_open": true,
+    "tickers": {
+      "TQQQ": {
+        "score": 0.0,
+        "direction": null,
+        "threshold": null
+      },
+      "SOXL": {
+        "score": 0.5,
+        "direction": null,
+        "threshold": null
+      },
+      "UPRO": {
+        "score": 0.0,
+        "direction": null,
+        "threshold": null
+      },
+      "AAPL": {
+        "score": 0.5,
+        "direction": null,
+        "threshold": null
+      },
+      "GOOGL": {
+        "score": 0.5,
+        "direction": null,
+        "threshold": null
+      }
+    }
   },
   "universe_candidates": [
     {
-      "ticker": "ALLW",
-      "name": "State Street Bridgewater All Weather ETF",
-      "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 26.139999389648438,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-30T03:43:19.619687+00:00"
-    },
-    {
-      "ticker": "ALOY",
-      "name": "REalloys Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 5.340000152587891,
-      "stop_price": 4.193209091395172,
-      "target_price": 7.633582274973327,
-      "position_pct": 0.046564717264486105,
-      "as_of": "2026-12-30T03:43:19.619687+00:00"
-    },
-    {
-      "ticker": "WRLD",
-      "name": "World Acceptance Corporation - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 112.62000274658203,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-30T03:43:19.619687+00:00"
-    },
-    {
-      "ticker": "DBC",
-      "name": "Invesco DB Commodity Index Tracking Fund",
-      "exchange": "NYSE Arca",
-      "score": -3.0,
-      "direction": "SELL",
-      "price": 27.799999237060547,
-      "stop_price": null,
-      "target_price": null,
-      "position_pct": null,
-      "as_of": "2026-12-30T03:43:19.619687+00:00"
-    },
-    {
-      "ticker": "MSM",
-      "name": "MSC Industrial Direct Company, Inc. Common Stock",
+      "ticker": "KWR",
+      "name": "Quaker Houghton Common Stock",
       "exchange": "NYSE",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 121.81999969482422,
-      "stop_price": 115.80193944903873,
-      "target_price": 133.8561201863952,
-      "position_pct": 0.20242402820765387,
-      "as_of": "2026-12-30T03:43:19.619687+00:00"
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 135.22999572753906,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-31T03:57:42.018191+00:00"
     },
     {
-      "ticker": "TEN",
-      "name": "Tsakos Energy Navigation Ltd Common Shares",
-      "exchange": "NYSE",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 50.220001220703125,
-      "stop_price": 46.67325304217994,
-      "target_price": 57.3134975777495,
-      "position_pct": 0.1415944935837366,
-      "as_of": "2026-12-30T03:43:19.619687+00:00"
+      "ticker": "XDTE",
+      "name": "Roundhill S&P 500 0DTE Covered Call Strategy ETF",
+      "exchange": "Cboe BZX",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 33.97999954223633,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-31T03:57:42.018191+00:00"
     },
     {
-      "ticker": "USDU",
-      "name": "WisdomTree Bloomberg U.S. Dollar Bullish Fund",
-      "exchange": "NYSE Arca",
+      "ticker": "AGEN",
+      "name": "Agenus Inc. - Common Stock",
+      "exchange": "NASDAQ",
+      "score": -3.0,
+      "direction": "SELL",
+      "price": 5.480000019073486,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-31T03:57:42.018191+00:00"
+    },
+    {
+      "ticker": "ARVN",
+      "name": "Arvinas, Inc. - Common Stock",
+      "exchange": "NASDAQ",
+      "score": -3.0,
+      "direction": "SELL",
+      "price": 5.869999885559082,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-31T03:57:42.018191+00:00"
+    },
+    {
+      "ticker": "BWIN",
+      "name": "The Baldwin Insurance Group, Inc. - Class A Common Stock",
+      "exchange": "NASDAQ",
       "score": 3.0,
       "direction": "BUY",
-      "price": 27.639999389648438,
-      "stop_price": 27.28574790093983,
-      "target_price": 28.34850236706566,
+      "price": 32.439998626708984,
+      "stop_price": 32.23506552304828,
+      "target_price": 32.849864834030406,
       "position_pct": 0.25,
-      "as_of": "2026-12-30T03:43:19.619687+00:00"
+      "as_of": "2026-12-31T03:57:42.018191+00:00"
     },
     {
-      "ticker": "ZROZ",
-      "name": "PIMCO 25  Year Zero Coupon U.S. Treasury Index Exchange-Traded Fund",
-      "exchange": "NYSE Arca",
+      "ticker": "DSGN",
+      "name": "Design Therapeutics, Inc. - Common Stock",
+      "exchange": "NASDAQ",
       "score": -3.0,
       "direction": "SELL",
-      "price": 56.5099983215332,
+      "price": 8.010000228881836,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-30T03:43:19.619687+00:00"
+      "as_of": "2026-12-31T03:57:42.018191+00:00"
+    },
+    {
+      "ticker": "ELVN",
+      "name": "Enliven Therapeutics, Inc.  - Common Stock",
+      "exchange": "NASDAQ",
+      "score": -3.0,
+      "direction": "SELL",
+      "price": 44.93000030517578,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-31T03:57:42.018191+00:00"
+    },
+    {
+      "ticker": "FSLY",
+      "name": "Fastly, Inc. - Class A Common Stock",
+      "exchange": "NASDAQ",
+      "score": 3.0,
+      "direction": "BUY",
+      "price": 21.670000076293945,
+      "stop_price": 18.97686815436136,
+      "target_price": 27.056263920159115,
+      "position_pct": 0.08046393828618542,
+      "as_of": "2026-12-31T03:57:42.018191+00:00"
+    },
+    {
+      "ticker": "JEM",
+      "name": "707 Cayman Holdings Limited - Class A Ordinary Shares",
+      "exchange": "NASDAQ",
+      "score": -3.0,
+      "direction": "SELL",
+      "price": 3.359999895095825,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-31T03:57:42.018191+00:00"
+    },
+    {
+      "ticker": "LGIH",
+      "name": "LGI Homes, Inc. - Common Stock",
+      "exchange": "NASDAQ",
+      "score": -3.0,
+      "direction": "SELL",
+      "price": 31.729999542236328,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2026-12-31T03:57:42.018191+00:00"
     }
   ]
 }
