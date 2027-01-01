@@ -1,31 +1,31 @@
 {
-  "generated_at": "2027-01-01T01:35:55.641924",
+  "generated_at": "2027-01-01T20:47:54.795924",
   "tickers": [
     {
       "ticker": "TQQQ",
       "calibration": {
         "status": "calibrated",
         "weights": {
-          "BollingerBands": 0.6045411022802901,
+          "BollingerBands": 0.49569726582714396,
           "Fibonacci": 0.0,
-          "Ichimoku": 0.022262541661975985,
+          "Ichimoku": 0.0,
           "MACD": 0.0,
           "MA": 0.0,
-          "RSI": 6.3731963560577345,
+          "RSI": 6.504302734172857,
           "SupportResistance": 0.0
         },
         "buy_threshold": 2.0,
         "sell_threshold": -2.0,
         "test_metrics": {
-          "cumulative_return": 0.5106500963424982,
-          "cagr": 0.5110770085171801,
-          "max_drawdown": -0.31833220219940905,
-          "sharpe_ratio": 1.3188681562491715,
-          "win_rate": 1.0,
-          "avg_win_loss_ratio": null,
+          "cumulative_return": 0.42842446042496296,
+          "cagr": 0.42877336347685646,
+          "max_drawdown": -0.31833218570005206,
+          "sharpe_ratio": 1.0448816275588184,
+          "win_rate": 0.5,
+          "avg_win_loss_ratio": 94.67688381842044,
           "total_trades": 2,
-          "benchmark_return": 0.08683435364549386,
-          "excess_return": 0.4238157426970044
+          "benchmark_return": 0.06137022325341457,
+          "excess_return": 0.3670542371715484
         }
       }
     },
@@ -34,26 +34,26 @@
       "calibration": {
         "status": "calibrated",
         "weights": {
-          "BollingerBands": 1.8965942444329804,
+          "BollingerBands": 1.7049159771654183,
           "Fibonacci": 0.0,
-          "Ichimoku": 1.392639724468566,
+          "Ichimoku": 1.4408111710135534,
           "MACD": 0.0,
-          "MA": 1.5804399931878441,
-          "RSI": 2.1303260379106086,
+          "MA": 1.635108301427168,
+          "RSI": 2.219164550393861,
           "SupportResistance": 0.0
         },
         "buy_threshold": 2.0,
         "sell_threshold": -2.0,
         "test_metrics": {
-          "cumulative_return": -0.6016392923329685,
-          "cagr": -0.6018903434339867,
-          "max_drawdown": -0.812016811605188,
-          "sharpe_ratio": -0.31839395109037444,
+          "cumulative_return": -0.7049171670694849,
+          "cagr": -0.7051637409467644,
+          "max_drawdown": -0.8165215844028496,
+          "sharpe_ratio": -0.43037658218982666,
           "win_rate": 0.0,
           "avg_win_loss_ratio": 0.0,
           "total_trades": 1,
-          "benchmark_return": 0.08683435364549386,
-          "excess_return": -0.6884736459784624
+          "benchmark_return": 0.06137022325341457,
+          "excess_return": -0.7662873903228995
         }
       }
     },
@@ -62,26 +62,26 @@
       "calibration": {
         "status": "calibrated",
         "weights": {
-          "BollingerBands": 1.1219643279295906,
+          "BollingerBands": 1.2134271408357222,
           "Fibonacci": 0.0,
-          "Ichimoku": 0.4819971564208786,
+          "Ichimoku": 0.46152072980256503,
           "MACD": 0.0,
           "MA": 0.0,
-          "RSI": 5.396038515649531,
+          "RSI": 5.325052129361712,
           "SupportResistance": 0.0
         },
         "buy_threshold": 2.0,
         "sell_threshold": -2.0,
         "test_metrics": {
-          "cumulative_return": 0.5677088138068431,
-          "cagr": 0.5681916728859051,
-          "max_drawdown": -0.11171907546102844,
-          "sharpe_ratio": 2.1879872147943193,
+          "cumulative_return": 0.4529194216508603,
+          "cagr": 0.4532912324130518,
+          "max_drawdown": -0.19918634997114848,
+          "sharpe_ratio": 1.4886119047956634,
           "win_rate": 1.0,
           "avg_win_loss_ratio": null,
           "total_trades": 2,
-          "benchmark_return": 0.08683435364549386,
-          "excess_return": 0.48087446016134927
+          "benchmark_return": 0.06137022325341457,
+          "excess_return": 0.39154919839744573
         }
       }
     },
@@ -90,26 +90,26 @@
       "calibration": {
         "status": "calibrated",
         "weights": {
-          "BollingerBands": 1.665884334610785,
+          "BollingerBands": 1.6491954241625113,
           "Fibonacci": 0.0,
-          "Ichimoku": 1.68452470055059,
-          "MACD": 0.7117272266191673,
+          "Ichimoku": 1.7288497015465147,
+          "MACD": 0.5646599621472257,
           "MA": 0.0,
-          "RSI": 2.937863738219458,
+          "RSI": 3.057294912143748,
           "SupportResistance": 0.0
         },
         "buy_threshold": 2.0,
         "sell_threshold": -2.0,
         "test_metrics": {
-          "cumulative_return": 0.3214906703658209,
-          "cagr": 0.32174300901743536,
-          "max_drawdown": -0.11239477165146972,
-          "sharpe_ratio": 1.704424621109574,
-          "win_rate": 1.0,
-          "avg_win_loss_ratio": null,
+          "cumulative_return": 0.2693370354754516,
+          "cagr": 0.26954440187246687,
+          "max_drawdown": -0.11239461886173219,
+          "sharpe_ratio": 1.4033379537665127,
+          "win_rate": 0.6666666666666666,
+          "avg_win_loss_ratio": 4.300278129664684,
           "total_trades": 3,
-          "benchmark_return": 0.08683435364549386,
-          "excess_return": 0.23465631672032705
+          "benchmark_return": 0.06137022325341457,
+          "excess_return": 0.20796681222203706
         }
       }
     },
@@ -118,12 +118,12 @@
       "calibration": {
         "status": "calibrated",
         "weights": {
-          "BollingerBands": 2.081324175122343,
+          "BollingerBands": 1.770230400713741,
           "Fibonacci": 0.0,
-          "Ichimoku": 0.2706380031298047,
-          "MACD": 1.3112797175542776,
-          "MA": 0.7150750290231596,
-          "RSI": 2.621683075170415,
+          "Ichimoku": 0.28414763373573243,
+          "MACD": 1.5934485234508986,
+          "MA": 0.7450942120812833,
+          "RSI": 2.607079230018344,
           "SupportResistance": 0.0
         },
         "buy_threshold": 5.0,
@@ -136,8 +136,8 @@
           "win_rate": 0.0,
           "avg_win_loss_ratio": 0.0,
           "total_trades": 0,
-          "benchmark_return": 0.08683435364549386,
-          "excess_return": -0.08683435364549386
+          "benchmark_return": 0.06137022325341457,
+          "excess_return": -0.06137022325341457
         }
       }
     }
@@ -207,130 +207,156 @@
     }
   ],
   "last_check": {
-    "timestamp": "2026-12-31T20:35:55.323233-05:00",
-    "market_open": false,
-    "tickers": {}
+    "timestamp": "2027-01-01T15:47:50.609450-05:00",
+    "market_open": true,
+    "tickers": {
+      "TQQQ": {
+        "score": 0.0,
+        "direction": null,
+        "threshold": null
+      },
+      "SOXL": {
+        "score": 0.5,
+        "direction": null,
+        "threshold": null
+      },
+      "UPRO": {
+        "score": 0.0,
+        "direction": null,
+        "threshold": null
+      },
+      "AAPL": {
+        "score": 0.5,
+        "direction": null,
+        "threshold": null
+      },
+      "GOOGL": {
+        "score": 0.5,
+        "direction": null,
+        "threshold": null
+      }
+    }
   },
   "universe_candidates": [
     {
-      "ticker": "KWR",
-      "name": "Quaker Houghton Common Stock",
+      "ticker": "GRRR",
+      "name": "Gorilla Technology Group Inc. - Ordinary shares",
+      "exchange": "NASDAQ",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 4.75,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2027-01-01T03:58:08.104204+00:00"
+    },
+    {
+      "ticker": "TILE",
+      "name": "Interface, Inc. - Common Stock",
+      "exchange": "NASDAQ",
+      "score": -4.5,
+      "direction": "SELL",
+      "price": 26.719999313354492,
+      "stop_price": null,
+      "target_price": null,
+      "position_pct": null,
+      "as_of": "2027-01-01T03:58:08.104204+00:00"
+    },
+    {
+      "ticker": "BXSL",
+      "name": "Blackstone Secured Lending Fund Common Shares of Beneficial Interest",
       "exchange": "NYSE",
       "score": -4.5,
       "direction": "SELL",
-      "price": 135.22999572753906,
+      "price": 21.110000610351562,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-31T03:57:42.018191+00:00"
+      "as_of": "2027-01-01T03:58:08.104204+00:00"
     },
     {
-      "ticker": "XDTE",
-      "name": "Roundhill S&P 500 0DTE Covered Call Strategy ETF",
+      "ticker": "FLHY",
+      "name": "Franklin High Yield Corporate ETF",
       "exchange": "Cboe BZX",
       "score": -4.5,
       "direction": "SELL",
-      "price": 33.97999954223633,
+      "price": 22.954999923706055,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-31T03:57:42.018191+00:00"
+      "as_of": "2027-01-01T03:58:08.104204+00:00"
     },
     {
-      "ticker": "AGEN",
-      "name": "Agenus Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -3.0,
+      "ticker": "FPF",
+      "name": "First Trust Intermediate Duration Preferred & Income Fund Common Shares of Beneficial Interest",
+      "exchange": "NYSE",
+      "score": -4.5,
       "direction": "SELL",
-      "price": 5.480000019073486,
+      "price": 15.010000228881836,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-31T03:57:42.018191+00:00"
+      "as_of": "2027-01-01T03:58:08.104204+00:00"
     },
     {
-      "ticker": "ARVN",
-      "name": "Arvinas, Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -3.0,
+      "ticker": "HYLB",
+      "name": "Xtrackers USD High Yield Corporate Bond ETF",
+      "exchange": "NYSE Arca",
+      "score": -4.5,
       "direction": "SELL",
-      "price": 5.869999885559082,
+      "price": 34.40999984741211,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-31T03:57:42.018191+00:00"
+      "as_of": "2027-01-01T03:58:08.104204+00:00"
     },
     {
-      "ticker": "BWIN",
-      "name": "The Baldwin Insurance Group, Inc. - Class A Common Stock",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 32.439998626708984,
-      "stop_price": 32.23506552304828,
-      "target_price": 32.849864834030406,
-      "position_pct": 0.25,
-      "as_of": "2026-12-31T03:57:42.018191+00:00"
-    },
-    {
-      "ticker": "DSGN",
-      "name": "Design Therapeutics, Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -3.0,
+      "ticker": "MINT",
+      "name": "PIMCO Enhanced Short Maturity Active Exchange-Traded Fund",
+      "exchange": "NYSE Arca",
+      "score": -4.5,
       "direction": "SELL",
-      "price": 8.010000228881836,
+      "price": 100.33999633789062,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-31T03:57:42.018191+00:00"
+      "as_of": "2027-01-01T03:58:08.104204+00:00"
     },
     {
-      "ticker": "ELVN",
-      "name": "Enliven Therapeutics, Inc.  - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -3.0,
+      "ticker": "MQY",
+      "name": "Blackrock MuniYield Quality Fund, Inc. Common Stock",
+      "exchange": "NYSE",
+      "score": -4.5,
       "direction": "SELL",
-      "price": 44.93000030517578,
+      "price": 9.630000114440918,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-31T03:57:42.018191+00:00"
+      "as_of": "2027-01-01T03:58:08.104204+00:00"
     },
     {
-      "ticker": "FSLY",
-      "name": "Fastly, Inc. - Class A Common Stock",
-      "exchange": "NASDAQ",
-      "score": 3.0,
-      "direction": "BUY",
-      "price": 21.670000076293945,
-      "stop_price": 18.97686815436136,
-      "target_price": 27.056263920159115,
-      "position_pct": 0.08046393828618542,
-      "as_of": "2026-12-31T03:57:42.018191+00:00"
-    },
-    {
-      "ticker": "JEM",
-      "name": "707 Cayman Holdings Limited - Class A Ordinary Shares",
-      "exchange": "NASDAQ",
-      "score": -3.0,
+      "ticker": "MYI",
+      "name": "Blackrock MuniYield Quality Fund III, Inc Common Stock",
+      "exchange": "NYSE",
+      "score": -4.5,
       "direction": "SELL",
-      "price": 3.359999895095825,
+      "price": 9.25,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-31T03:57:42.018191+00:00"
+      "as_of": "2027-01-01T03:58:08.104204+00:00"
     },
     {
-      "ticker": "LGIH",
-      "name": "LGI Homes, Inc. - Common Stock",
-      "exchange": "NASDAQ",
-      "score": -3.0,
+      "ticker": "NMCO",
+      "name": "Nuveen Municipal Credit Opportunities Fund Common Shares",
+      "exchange": "NYSE",
+      "score": -4.5,
       "direction": "SELL",
-      "price": 31.729999542236328,
+      "price": 7.96999979019165,
       "stop_price": null,
       "target_price": null,
       "position_pct": null,
-      "as_of": "2026-12-31T03:57:42.018191+00:00"
+      "as_of": "2027-01-01T03:58:08.104204+00:00"
     }
   ]
 }
