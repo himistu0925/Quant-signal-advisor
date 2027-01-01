@@ -1,26 +1,26 @@
 {
   "ticker": "GOOGL",
   "weights": {
-    "BollingerBands": 2.081324175122343,
+    "BollingerBands": 1.770230400713741,
     "Fibonacci": 0.0,
-    "Ichimoku": 0.2706380031298047,
-    "MACD": 1.3112797175542776,
-    "MA": 0.7150750290231596,
-    "RSI": 2.621683075170415,
+    "Ichimoku": 0.28414763373573243,
+    "MACD": 1.5934485234508986,
+    "MA": 0.7450942120812833,
+    "RSI": 2.607079230018344,
     "SupportResistance": 0.0
   },
   "buy_threshold": 5.0,
   "sell_threshold": -5.0,
   "train_metrics": {
-    "cumulative_return": 1.1864011784001738,
-    "cagr": 0.24351244586203946,
-    "max_drawdown": -0.07813171902217442,
-    "sharpe_ratio": 1.622918617722724,
+    "cumulative_return": 1.1445774466326064,
+    "cagr": 0.23623891759807703,
+    "max_drawdown": -0.08201183753499641,
+    "sharpe_ratio": 1.5451437775883752,
     "win_rate": 1.0,
     "avg_win_loss_ratio": null,
     "total_trades": 1,
-    "benchmark_return": 0.49638192253150537,
-    "excess_return": 0.6900192558686684
+    "benchmark_return": 0.437747083353905,
+    "excess_return": 0.7068303632787014
   },
   "test_metrics": {
     "cumulative_return": 0.0,
@@ -30,7 +30,7 @@
     "win_rate": 0.0,
     "avg_win_loss_ratio": 0.0,
     "total_trades": 0,
-    "benchmark_return": 0.08683435364549386,
-    "excess_return": -0.08683435364549386
+    "benchmark_return": 0.06137022325341457,
+    "excess_return": -0.06137022325341457
   }
 }

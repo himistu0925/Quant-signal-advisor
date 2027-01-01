@@ -1,36 +1,36 @@
 {
   "ticker": "TQQQ",
   "weights": {
-    "BollingerBands": 0.6045411022802901,
+    "BollingerBands": 0.49569726582714396,
     "Fibonacci": 0.0,
-    "Ichimoku": 0.022262541661975985,
+    "Ichimoku": 0.0,
     "MACD": 0.0,
     "MA": 0.0,
-    "RSI": 6.3731963560577345,
+    "RSI": 6.504302734172857,
     "SupportResistance": 0.0
   },
   "buy_threshold": 2.0,
   "sell_threshold": -2.0,
   "train_metrics": {
-    "cumulative_return": 2.7195110793061557,
-    "cagr": 0.4419151651833173,
-    "max_drawdown": -0.4203718853113545,
-    "sharpe_ratio": 1.042681998796798,
+    "cumulative_return": 2.7195107468654456,
+    "cagr": 0.4407108360707199,
+    "max_drawdown": -0.42037177133736414,
+    "sharpe_ratio": 1.0426820648552941,
     "win_rate": 1.0,
     "avg_win_loss_ratio": null,
     "total_trades": 4,
-    "benchmark_return": 0.49638192253150537,
-    "excess_return": 2.2231291567746503
+    "benchmark_return": 0.437747083353905,
+    "excess_return": 2.2817636635115406
   },
   "test_metrics": {
-    "cumulative_return": 0.5106500963424982,
-    "cagr": 0.5110770085171801,
-    "max_drawdown": -0.31833220219940905,
-    "sharpe_ratio": 1.3188681562491715,
-    "win_rate": 1.0,
-    "avg_win_loss_ratio": null,
+    "cumulative_return": 0.42842446042496296,
+    "cagr": 0.42877336347685646,
+    "max_drawdown": -0.31833218570005206,
+    "sharpe_ratio": 1.0448816275588184,
+    "win_rate": 0.5,
+    "avg_win_loss_ratio": 94.67688381842044,
     "total_trades": 2,
-    "benchmark_return": 0.08683435364549386,
-    "excess_return": 0.4238157426970044
+    "benchmark_return": 0.06137022325341457,
+    "excess_return": 0.3670542371715484
   }
 }

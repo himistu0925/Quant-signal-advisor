@@ -1,36 +1,36 @@
 {
   "ticker": "AAPL",
   "weights": {
-    "BollingerBands": 1.665884334610785,
+    "BollingerBands": 1.6491954241625113,
     "Fibonacci": 0.0,
-    "Ichimoku": 1.68452470055059,
-    "MACD": 0.7117272266191673,
+    "Ichimoku": 1.7288497015465147,
+    "MACD": 0.5646599621472257,
     "MA": 0.0,
-    "RSI": 2.937863738219458,
+    "RSI": 3.057294912143748,
     "SupportResistance": 0.0
   },
   "buy_threshold": 2.0,
   "sell_threshold": -2.0,
   "train_metrics": {
-    "cumulative_return": 0.361937575687437,
-    "cagr": 0.08987514667514929,
-    "max_drawdown": -0.24299090318614047,
-    "sharpe_ratio": 0.513437319792326,
+    "cumulative_return": 0.36193724864001786,
+    "cagr": 0.0896609441039693,
+    "max_drawdown": -0.24299074517669594,
+    "sharpe_ratio": 0.5134373167676055,
     "win_rate": 1.0,
     "avg_win_loss_ratio": null,
     "total_trades": 5,
-    "benchmark_return": 0.49638192253150537,
-    "excess_return": -0.13444434684406836
+    "benchmark_return": 0.437747083353905,
+    "excess_return": -0.07580983471388714
   },
   "test_metrics": {
-    "cumulative_return": 0.3214906703658209,
-    "cagr": 0.32174300901743536,
-    "max_drawdown": -0.11239477165146972,
-    "sharpe_ratio": 1.704424621109574,
-    "win_rate": 1.0,
-    "avg_win_loss_ratio": null,
+    "cumulative_return": 0.2693370354754516,
+    "cagr": 0.26954440187246687,
+    "max_drawdown": -0.11239461886173219,
+    "sharpe_ratio": 1.4033379537665127,
+    "win_rate": 0.6666666666666666,
+    "avg_win_loss_ratio": 4.300278129664684,
     "total_trades": 3,
-    "benchmark_return": 0.08683435364549386,
-    "excess_return": 0.23465631672032705
+    "benchmark_return": 0.06137022325341457,
+    "excess_return": 0.20796681222203706
   }
 }
