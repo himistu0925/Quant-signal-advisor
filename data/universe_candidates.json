@@ -9,7 +9,7 @@
     "stop_price": null,
     "target_price": null,
     "position_pct": null,
-    "as_of": "2027-01-01T03:58:08.104204+00:00"
+    "as_of": "2027-01-02T03:43:32.366382+00:00"
   },
   {
     "ticker": "TILE",
@@ -21,7 +21,7 @@
     "stop_price": null,
     "target_price": null,
     "position_pct": null,
-    "as_of": "2027-01-01T03:58:08.104204+00:00"
+    "as_of": "2027-01-02T03:43:32.366382+00:00"
   },
   {
     "ticker": "BXSL",
@@ -33,7 +33,7 @@
     "stop_price": null,
     "target_price": null,
     "position_pct": null,
-    "as_of": "2027-01-01T03:58:08.104204+00:00"
+    "as_of": "2027-01-02T03:43:32.366382+00:00"
   },
   {
     "ticker": "FLHY",
@@ -45,7 +45,7 @@
     "stop_price": null,
     "target_price": null,
     "position_pct": null,
-    "as_of": "2027-01-01T03:58:08.104204+00:00"
+    "as_of": "2027-01-02T03:43:32.366382+00:00"
   },
   {
     "ticker": "FPF",
@@ -57,7 +57,7 @@
     "stop_price": null,
     "target_price": null,
     "position_pct": null,
-    "as_of": "2027-01-01T03:58:08.104204+00:00"
+    "as_of": "2027-01-02T03:43:32.366382+00:00"
   },
   {
     "ticker": "HYLB",
@@ -69,7 +69,7 @@
     "stop_price": null,
     "target_price": null,
     "position_pct": null,
-    "as_of": "2027-01-01T03:58:08.104204+00:00"
+    "as_of": "2027-01-02T03:43:32.366382+00:00"
   },
   {
     "ticker": "MINT",
@@ -81,7 +81,7 @@
     "stop_price": null,
     "target_price": null,
     "position_pct": null,
-    "as_of": "2027-01-01T03:58:08.104204+00:00"
+    "as_of": "2027-01-02T03:43:32.366382+00:00"
   },
   {
     "ticker": "MQY",
@@ -93,7 +93,7 @@
     "stop_price": null,
     "target_price": null,
     "position_pct": null,
-    "as_of": "2027-01-01T03:58:08.104204+00:00"
+    "as_of": "2027-01-02T03:43:32.366382+00:00"
   },
   {
     "ticker": "MYI",
@@ -105,7 +105,7 @@
     "stop_price": null,
     "target_price": null,
     "position_pct": null,
-    "as_of": "2027-01-01T03:58:08.104204+00:00"
+    "as_of": "2027-01-02T03:43:32.366382+00:00"
   },
   {
     "ticker": "NMCO",
@@ -117,6 +117,6 @@
     "stop_price": null,
     "target_price": null,
     "position_pct": null,
-    "as_of": "2027-01-01T03:58:08.104204+00:00"
+    "as_of": "2027-01-02T03:43:32.366382+00:00"
   }
 ]
